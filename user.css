@@ -1,5 +1,11 @@
 * {
-    --spice-main-elevated: rgba(0, 0, 0, 0.4)
+    --spice-main-elevated: rgba(0, 0, 0, 0.75);
+    --spice-main: rgba(0, 0, 0, 0.6);
+    --spice-sidebar: rgba(0, 0, 0, 0.7);
+    --spice-player: rgba(0, 0, 0, 0.8);
+    --spice-card: rgba(0, 0, 0, 0.65);
+    --spice-shadow: rgba(0, 0, 0, 0.5);
+    --spice-subtext: rgba(255, 255, 255, 0.7);
 }
 
 .Root__top-container {
@@ -38,29 +44,66 @@
 
 .progress-bar__slider {
     transform: translate(-50%, -50%) !important;
-    background-color: transparent !important;
-    background-image: url("https://www.nyan.cat/cats/original.gif");
-    background-size: cover;
-    height: 20px;
-    width: 32px;
-    box-shadow: none;
+    background-color: #000000 !important;
+    background-image: none !important;
+    border: 2px solid #ffffff !important;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
     display: flex;
 }
 
 .x-progressBar-fillColor {
-    background-color: transparent !important;
-    background-image: linear-gradient(90deg,
-            rgba(255, 0, 0, 1) 0%,
-            rgba(255, 154, 0, 1) 10%,
-            rgba(208, 222, 33, 1) 20%,
-            rgba(79, 220, 74, 1) 30%,
-            rgba(63, 218, 216, 1) 40%,
-            rgba(47, 201, 226, 1) 50%,
-            rgba(28, 127, 238, 1) 60%,
-            rgba(95, 21, 242, 1) 70%,
-            rgba(186, 12, 248, 1) 80%,
-            rgba(251, 7, 217, 1) 90%,
-            rgba(255, 0, 0, 1) 100%);
+    background-color: #000000 !important;
+    background-image: none !important;
+    opacity: 1 !important;
+}
+
+/* Progress bar background (unfilled part) */
+.playback-bar__progress-time-elapsed,
+.progress-bar,
+.x-progressBar-progressBarBg {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.progress-bar__bg {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Progress bar time labels - change to black */
+.playback-bar__progress-time,
+.progress-bar__time-elapsed,
+.progress-bar__time-remaining,
+[data-testid="playback-position"],
+[data-testid="playback-duration"],
+.main-playbackBarRemainingTime-container,
+.Type__TypeElement-sc-goli3j-0 {
+    color: #000000 !important;
+}
+
+/* Playback control buttons - change to black */
+.player-controls__buttons button,
+.main-playPauseButton-button,
+[data-testid="control-button-playpause"],
+[data-testid="control-button-skip-forward"],
+[data-testid="control-button-skip-back"],
+[data-testid="control-button-shuffle"],
+[data-testid="control-button-repeat"],
+.Root__now-playing-bar button {
+    color: #000000 !important;
+}
+
+.player-controls__buttons button svg,
+.main-playPauseButton-button svg,
+[data-testid="control-button-playpause"] svg,
+[data-testid="control-button-skip-forward"] svg,
+[data-testid="control-button-skip-back"] svg,
+[data-testid="control-button-shuffle"] svg,
+[data-testid="control-button-repeat"] svg,
+.Root__now-playing-bar button svg {
+    fill: #000000 !important;
+    color: #000000 !important;
 }
 
 /* Global */

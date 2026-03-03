@@ -78,8 +78,8 @@ changeSvgs([
 ])
 
 waitForElement([".Root__top-container"], ([el]) => {
-  // Fixed purple background
-  el.style.backgroundImage = `url("assets/Purple/background.png")`;
+  // Fixed purple background from GitHub
+  el.style.backgroundImage = `url(https://raw.githubusercontent.com/ngquochuy0101/SpicetifyCat-Purple/main/assets/Purple/background.png)`;
 })
 
 /**
